@@ -1,6 +1,6 @@
 package com.company.ex4;
 
-import com.company.ex4.bean.CarWithoutEngine;
+import com.company.ex4.bean.CarWithoutBeanDependency;
 import com.company.ex4.bean.Engine;
 import com.company.ex4.config.CarConfig;
 import org.springframework.context.annotation.AnnotationConfigApplicationContext;
@@ -11,7 +11,7 @@ public class Example4_2 {
 
     static void main() {
         showEngine();
-        showCarWithoutEngine();
+        showCarWithoutDependency();
     }
 
     private static void showEngine() {
@@ -21,10 +21,10 @@ public class Example4_2 {
         IO.println(engine);
     }
 
-    private static void showCarWithoutEngine() {
-        IO.println("showCarWithoutEngine");
+    private static void showCarWithoutDependency() {
+        IO.println("showCarWithoutDependency");
 
-        var car = CONTEXT.getBean(CarWithoutEngine.class);
+        var car = CONTEXT.getBean(CarWithoutBeanDependency.class);
         IO.println(car);
     }
 

@@ -16,7 +16,7 @@ import org.springframework.stereotype.Component;
 @Getter
 @Setter
 @ToString
-public class CarWithoutEngine {
+public class CarWithoutBeanDependency {
 
     private String name;
 
