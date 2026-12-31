@@ -6,7 +6,7 @@ import org.springframework.beans.factory.NoUniqueBeanDefinitionException;
 import org.springframework.context.ApplicationContext;
 import org.springframework.context.annotation.AnnotationConfigApplicationContext;
 
-public class Example1Class {
+public class Example1 {
 
     private static final ApplicationContext CONTEXT = new AnnotationConfigApplicationContext(ProjectConfig.class);
 
