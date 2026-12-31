@@ -13,6 +13,7 @@ public class Example2 {
         identifyVehicleByNameAndType();
         identifyVehicleByName();
         identifyMultiNameBeanVehicleByNameAndType();
+        ideintifyDefaultBean();
     }
 
     private static void identifyVehicleByNameAndType() {
@@ -37,6 +38,13 @@ public class Example2 {
 
         var citroen2 = CONTEXT.getBean("smallCar", Vehicle.class);
         IO.println(citroen2);
+    }
+
+    private static void ideintifyDefaultBean() {
+        IO.println("ideintifyDefaultBean");
+
+        var vehicle = CONTEXT.getBean(Vehicle.class);
+        IO.println(vehicle);
     }
 
 }

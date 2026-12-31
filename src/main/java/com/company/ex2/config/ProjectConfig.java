@@ -4,6 +4,7 @@ import com.company.ex2.bean.Vehicle;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.context.annotation.Description;
+import org.springframework.context.annotation.Primary;
 
 @Configuration
 public class ProjectConfig {
@@ -16,6 +17,7 @@ public class ProjectConfig {
     }
 
     @Bean(value = "renault")
+    @Primary
     Vehicle vehicle2() {
         return Vehicle.builder()
                 .name("Renault")
