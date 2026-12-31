@@ -4,7 +4,7 @@ import com.company.ex4.bean.Person;
 import com.company.ex4.config.ProjectConfig;
 import org.springframework.context.annotation.AnnotationConfigApplicationContext;
 
-public class Example4 {
+public class Example4_1 {
 
     private static final AnnotationConfigApplicationContext CONTEXT = new AnnotationConfigApplicationContext(ProjectConfig.class);
 
