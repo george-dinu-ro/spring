@@ -6,7 +6,7 @@ import lombok.Setter;
 import lombok.ToString;
 import org.springframework.stereotype.Component;
 
-@Component
+@Component("cappuccino")
 @NoArgsConstructor
 @Getter
 @Setter

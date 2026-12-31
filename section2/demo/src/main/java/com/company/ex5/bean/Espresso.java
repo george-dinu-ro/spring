@@ -7,7 +7,7 @@ import lombok.ToString;
 import org.springframework.context.annotation.Primary;
 import org.springframework.stereotype.Component;
 
-@Component
+@Component("espresso")
 @Primary
 @NoArgsConstructor
 @Getter
