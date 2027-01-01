@@ -1,4 +1,4 @@
-package com.company.ex6.beans;
+package com.company.ex6.bean;
 
 import lombok.AllArgsConstructor;
 import lombok.Builder;
@@ -13,8 +13,14 @@ import lombok.ToString;
 @Getter
 @Setter
 @ToString
-public class Engine {
+public class Vehicle {
 
-    private String type;
+    private String name;
+
+    private Engine engine;
+
+    public Vehicle(Engine engine) {
+        this.engine = engine;
+    }
 
 }

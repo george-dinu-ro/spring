@@ -1,8 +1,8 @@
 package com.company.ex6.config;
 
-import com.company.ex6.beans.Bike;
-import com.company.ex6.beans.Engine;
-import com.company.ex6.beans.Vehicle;
+import com.company.ex6.bean.Bike;
+import com.company.ex6.bean.Engine;
+import com.company.ex6.bean.Vehicle;
 import org.springframework.beans.factory.BeanRegistrar;
 import org.springframework.beans.factory.BeanRegistry;
 import org.springframework.core.env.Environment;
