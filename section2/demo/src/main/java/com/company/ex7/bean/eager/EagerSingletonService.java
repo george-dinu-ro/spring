@@ -18,8 +18,4 @@ public class EagerSingletonService {
         IO.println("EagerSingletonService setUp");
     }
 
-    public void doJob() {
-        IO.println("EagerSingletonService doJob");
-    }
-
 }

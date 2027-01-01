@@ -10,12 +10,12 @@ public class Example7_1 {
     private static final ApplicationContext CONTEXT = new AnnotationConfigApplicationContext(EagerProjectConfig.class);
 
     static void main() {
-        startApplicationContext();
+        startEagerApplicationContext();
         callEagerSingleton();
     }
 
-    private static void startApplicationContext() {
-        IO.println("startApplicationContext");
+    private static void startEagerApplicationContext() {
+        IO.println("startEagerApplicationContext");
     }
 
     private static void callEagerSingleton() {
