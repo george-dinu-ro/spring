@@ -1,4 +1,4 @@
-package com.company.ex7.bean;
+package com.company.ex7.bean.eager;
 
 import jakarta.annotation.PostConstruct;
 import lombok.NoArgsConstructor;
